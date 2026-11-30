@@ -1,5 +1,5 @@
 {
- "updated": 1795993697443,
+ "updated": 1795998110193,
  "matched": 1132,
  "counts": {
   "new": 42,
@@ -12,14 +12,6 @@
   {
    "status": "rejected",
    "at": 1795766899000
-  },
-  {
-   "status": "applied",
-   "at": 1795737544000
-  },
-  {
-   "status": "applied",
-   "at": 1795736581000
   }
  ],
  "fresh": []
