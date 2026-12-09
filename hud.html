@@ -624,8 +624,8 @@ async function loadMailPrivate() {
   } catch (e) {}
 }
 
-// Counts only, written by the internship scan every 6 hours. No resume or application details live here.
-const NEWS = { applied: "Application received", interview: "Interview news", offer: "Offer news", rejected: "Application closed" };
+// Public copy: written by the internship scan every 6 hours. Only how many postings are listed; application
+// counts, replies and odds reasoning stay on the private site.
 async function loadJobsAge() {
   const topic = location.hash.slice(1);
   if (!/^[A-Za-z0-9_-]+$/.test(topic)) return;
@@ -640,14 +640,13 @@ async function loadIntern() {
   try {
     const res = await fetch("intern.json", { cache: "no-store" });
     if (!res.ok) throw new Error(res.status);
-    const d = await res.json(), c = d.counts || {};
+    const d = await res.json();
     health.intern = d.updated || 0; showHealth();
     loadJobsAge();
     $("intern-scan").textContent = `${d.matched ?? 0} matches · scanned ${dayName(d.updated).toLowerCase()} ${clock(d.updated)}`;
-    $("intern-stats").innerHTML = [["To review", c.new], ["In progress", c.progress], ["Applied", c.applied], ["Interviews", c.interview]]
+    $("intern-stats").innerHTML = [["Postings", d.listed]]
       .map(([k, v]) => `<div><b>${esc(v ?? 0)}</b><i>${esc(k)}</i></div>`).join("");
-    $("intern-news").innerHTML = (d.news || []).map((n) =>
-      `<li class="row due hot"><span class="k">${esc(dayName(n.at))}</span><span class="v">${esc(NEWS[n.status] || "Application update")}<span>Details on your internships page</span></span></li>`).join("");
+    $("intern-news").innerHTML = "";
     rows($("intern-new"), d.fresh || [], (j) =>
       `<li class="row"><span class="k">${esc(j.posted ? new Date(j.posted).toLocaleDateString("en-US", { month: "short", day: "numeric" }) : "New")}</span><span class="v">${esc(j.company)}<span>${esc(j.title)}</span></span></li>`, "");
     if (!(d.fresh || []).length) $("intern-new").innerHTML = "";
