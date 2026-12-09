@@ -1,5 +1,5 @@
 {
- "updated": 1796814452035,
+ "updated": 1796833252817,
  "matched": 1253,
  "counts": {
   "new": 78,
@@ -9,6 +9,10 @@
   "denied": 0
  },
  "news": [
+  {
+   "status": "rejected",
+   "at": 1796832480000
+  },
   {
    "status": "interview",
    "at": 1796689453000
