@@ -250,7 +250,7 @@ function render() {
 const keep = new Map();
 
 // Today's date in Eastern time, matching the digest's pick numbers
-const today = () => new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+const todayET = () => new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
 
 function card(j) {
   const d = j.details || {}, st = j.status || "new", url = safeUrl(j.url);
@@ -260,7 +260,7 @@ function card(j) {
   let body = `
     <div class="co"><span>${esc(j.company)}</span><span class="co-meta">${fresh(j)}${j.fit ? `<span class="odds ${j.fit.score >= 7 ? "hi" : j.fit.score >= 5 ? "mid" : "lo"}" title="Estimated hire odds">Odds ${esc(j.fit.score)}/10</span>` : ""}${
       j.posted ? `<span class="posted">Posted ${esc(day(j.posted))}</span>` : ""}${st !== "new" ? `<span class="status st-${esc(st)}">${esc(LABEL[st] || st)}</span>` : ""}</span></div>
-    <h3>${j.pick && j.pick.day === today() && st === "new" ? `<span class="status st-ready" title="Today's pick number: reply 'submit ${esc(j.pick.n)}' in the Jarvis thread">#${esc(j.pick.n)}</span> ` : ""}${esc(j.title)}</h3>
+    <h3>${j.pick && j.pick.day === todayET() && st === "new" ? `<span class="status st-ready" title="Today's pick number: reply 'submit ${esc(j.pick.n)}' by email or in the Jarvis thread">#${esc(j.pick.n)}</span> ` : ""}${esc(j.title)}</h3>
     ${j.hold ? `<p class="note warn">Jarvis needs you: ${esc(j.hold)}</p>` : ""}
     ${j.apply ? `<p class="note">Applies ${{ cloud: "from the cloud (no account needed)", laptop: "on your laptop (account site)", link: "after Jarvis finds the real application page" }[j.apply] || esc(j.apply)}</p>` : ""}
     ${j.fit?.why ? `<p class="note">Odds: ${esc(j.fit.why)}</p>` : ""}
