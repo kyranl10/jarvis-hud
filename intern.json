@@ -1,21 +1,21 @@
 {
- "updated": 1797358857373,
- "matched": 1348,
- "listed": 104,
+ "updated": 1797361142928,
+ "matched": 1353,
+ "listed": 109,
  "fresh": [
+  {
+   "company": "Q2",
+   "title": "2027 Summer Internship - Data Science",
+   "posted": 1797357964000
+  },
+  {
+   "company": "Hewlett Packard Enterprise",
+   "title": "Data Science Intern",
+   "posted": 1797357964000
+  },
   {
    "company": "Constellation",
    "title": "2027 Summer IT Data Engineering Intern (Remote)",
-   "posted": 1797356587219
-  },
-  {
-   "company": "Medpace",
-   "title": "Data Engineer Intern - Summer 2027",
-   "posted": 1797356587219
-  },
-  {
-   "company": "Red Bull New York",
-   "title": "2027 Internship, Summer - Data Science",
    "posted": 1797356587219
   }
  ]
