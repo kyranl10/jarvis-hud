@@ -80,7 +80,8 @@ header p { margin: 0; color: var(--muted); font-size: 15px; }
 .sort.src { margin-left: 0; }
 .status { font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; padding: 1px 7px; border: 1px solid currentColor; text-transform: uppercase; }
 .st-tailoring, .st-review { color: var(--gold); }
-.st-ready { color: var(--arc); }
+.st-ready, .st-queued { color: var(--arc); }
+.st-held { color: var(--gold); }
 .st-applied, .st-interview { color: var(--ok); }
 .st-offer { color: var(--ok); }
 .st-rejected, .st-denied { color: var(--alert); }
@@ -175,8 +176,8 @@ textarea { box-sizing: border-box; }
 <script>
 // Your internship search. On the private Jarvis site every button saves straight to your data store, and
 // resume tailoring and application help run on the site's quick AI. The public GitHub copy is read-only.
-const TABS = { new: ["new"], progress: ["tailoring", "review", "ready"], applied: ["applied", "interview", "offer"], rejected: ["rejected"], denied: ["denied"] };
-const LABEL = { new: "New", tailoring: "Tailoring", review: "Review resume", ready: "Ready to apply", applied: "Applied",
+const TABS = { new: ["new"], progress: ["tailoring", "review", "ready", "queued", "held"], applied: ["applied", "interview", "offer"], rejected: ["rejected"], denied: ["denied"] };
+const LABEL = { new: "New", tailoring: "Tailoring", review: "Review resume", ready: "Ready to apply", queued: "Approved: Jarvis applying", held: "Needs you", applied: "Applied",
                 interview: "Interview", offer: "Offer", rejected: "Rejected", denied: "Denied" };
 const MOVES = ["new", "review", "ready", "applied", "interview", "offer", "rejected", "denied"];
 const MOVE_LABEL = { new: "To review", review: "In progress: review resume", ready: "In progress: ready to apply" };
@@ -248,6 +249,9 @@ function render() {
 }
 const keep = new Map();
 
+// Today's date in Eastern time, matching the digest's pick numbers
+const today = () => new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+
 function card(j) {
   const d = j.details || {}, st = j.status || "new", url = safeUrl(j.url);
   const facts = [["Role", d.role], ["Dates", d.dates || (j.terms || []).join(", ")], ["Pay", d.pay || "Not listed"],
@@ -256,7 +260,9 @@ function card(j) {
   let body = `
     <div class="co"><span>${esc(j.company)}</span><span class="co-meta">${fresh(j)}${j.fit ? `<span class="odds ${j.fit.score >= 7 ? "hi" : j.fit.score >= 5 ? "mid" : "lo"}" title="Estimated hire odds">Odds ${esc(j.fit.score)}/10</span>` : ""}${
       j.posted ? `<span class="posted">Posted ${esc(day(j.posted))}</span>` : ""}${st !== "new" ? `<span class="status st-${esc(st)}">${esc(LABEL[st] || st)}</span>` : ""}</span></div>
-    <h3>${esc(j.title)}</h3>
+    <h3>${j.pick && j.pick.day === today() && st === "new" ? `<span class="status st-ready" title="Today's pick number: reply 'submit ${esc(j.pick.n)}' in the Jarvis thread">#${esc(j.pick.n)}</span> ` : ""}${esc(j.title)}</h3>
+    ${j.hold ? `<p class="note warn">Jarvis needs you: ${esc(j.hold)}</p>` : ""}
+    ${j.apply ? `<p class="note">Applies ${{ cloud: "from the cloud (no account needed)", laptop: "on your laptop (account site)", link: "after Jarvis finds the real application page" }[j.apply] || esc(j.apply)}</p>` : ""}
     ${j.fit?.why ? `<p class="note">Odds: ${esc(j.fit.why)}</p>` : ""}
     ${j.news ? `<p class="note warn">${esc(day(j.news.at))}: ${esc(j.news.text)}</p>` : ""}
     <dl class="facts">${facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
