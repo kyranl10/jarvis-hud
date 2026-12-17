@@ -1,13 +1,8 @@
 {
- "updated": 1797516195818,
+ "updated": 1797517051623,
  "matched": 1404,
  "listed": 178,
  "fresh": [
-  {
-   "company": "Susquehanna International Group",
-   "title": "Analytics Internship: Summer 2027",
-   "posted": 1797433230000
-  },
   {
    "company": "AbbVie",
    "title": "Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
@@ -17,6 +12,11 @@
    "company": "Red Bull New York",
    "title": "2027 Internship, Summer - Data Science",
    "posted": 1797356587219
+  },
+  {
+   "company": "Corcept Therapeutics",
+   "title": "Data Science & Engineering Intern - Market Planning & Operations",
+   "posted": 1797355329000
   }
  ]
 }
