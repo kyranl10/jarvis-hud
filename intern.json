@@ -1,7 +1,7 @@
 {
- "updated": 1797444186667,
+ "updated": 1797472742208,
  "matched": 1374,
- "listed": 154,
+ "listed": 153,
  "fresh": [
   {
    "company": "CareSource",
@@ -9,14 +9,14 @@
    "posted": 1797436460000
   },
   {
+   "company": "Susquehanna International Group",
+   "title": "Analytics Internship: Summer 2027",
+   "posted": 1797433230000
+  },
+  {
    "company": "TMobile",
    "title": "Summer 2027 Assoc AI Engineer Internship",
    "posted": 1797422400000
-  },
-  {
-   "company": "Ralliant",
-   "title": "AI Product Quality & Innovation Intern",
-   "posted": 1797376395000
   }
  ]
 }
