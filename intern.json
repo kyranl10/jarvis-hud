@@ -1,22 +1,22 @@
 {
- "updated": 1797472742208,
+ "updated": 1797477666638,
  "matched": 1374,
- "listed": 153,
+ "listed": 155,
  "fresh": [
-  {
-   "company": "CareSource",
-   "title": "AI Healthcare Operations Intern",
-   "posted": 1797436460000
-  },
   {
    "company": "Susquehanna International Group",
    "title": "Analytics Internship: Summer 2027",
    "posted": 1797433230000
   },
   {
-   "company": "TMobile",
-   "title": "Summer 2027 Assoc AI Engineer Internship",
-   "posted": 1797422400000
+   "company": "AbbVie",
+   "title": "Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
+   "posted": 1797363008000
+  },
+  {
+   "company": "Red Bull New York",
+   "title": "2027 Internship, Summer - Data Science",
+   "posted": 1797356587219
   }
  ]
 }
