@@ -1,21 +1,21 @@
 {
- "updated": 1797524436721,
- "matched": 1404,
- "listed": 179,
+ "updated": 1797585666502,
+ "matched": 1409,
+ "listed": 181,
  "fresh": [
+  {
+   "company": "Dynacraft, A PACCAR Company",
+   "title": "Data Analyst Intern - Summer 2027",
+   "posted": 1797547431712
+  },
+  {
+   "company": "Dominion Energy",
+   "title": "Intern - Data Platform Engineering",
+   "posted": 1797547431712
+  },
   {
    "company": "Koch",
    "title": "Summer 2027 Business Analytics & Insights Intern",
-   "posted": 1797515072122
-  },
-  {
-   "company": "The Waldinger Corporation",
-   "title": "Intern - Data Engineering",
-   "posted": 1797515072122
-  },
-  {
-   "company": "State Street",
-   "title": "State Street Enterprise Risk Management - Interest Rate Risk Internship - Summer 2027",
    "posted": 1797515072122
   }
  ]
