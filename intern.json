@@ -1,8 +1,13 @@
 {
- "updated": 1798129324852,
- "matched": 1565,
- "listed": 314,
+ "updated": 1798131556097,
+ "matched": 1570,
+ "listed": 207,
  "fresh": [
+  {
+   "company": "Summit Credit Union",
+   "title": "Data Analyst Intern",
+   "posted": 1798125681000
+  },
   {
    "company": "South Jersey Industries",
    "title": "Data Analytics Intern",
@@ -11,11 +16,6 @@
   {
    "company": "Kenworth Truck Co.",
    "title": "Data Analyst Intern",
-   "posted": 1798112703040
-  },
-  {
-   "company": "RaceTrac",
-   "title": "Enterprise Analytics Intern",
    "posted": 1798112703040
   }
  ]
