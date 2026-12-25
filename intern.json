@@ -1,8 +1,13 @@
 {
- "updated": 1798230053679,
- "matched": 1628,
- "listed": 256,
+ "updated": 1798232316356,
+ "matched": 1633,
+ "listed": 261,
  "fresh": [
+  {
+   "company": "Stellantis",
+   "title": "Planning Student Program Intern - Data Analytics",
+   "posted": 1798226550000
+  },
   {
    "company": "Hubbell Incorporated",
    "title": "2027 Summer Intern: Finance - Pricing Data Analytics Intern",
@@ -11,11 +16,6 @@
   {
    "company": "Ibotta",
    "title": "Business Intelligence Intern",
-   "posted": 1798217022135
-  },
-  {
-   "company": "Arch Capital Group Ltd.",
-   "title": "Data and Analytics Intern",
    "posted": 1798217022135
   }
  ]
