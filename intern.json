@@ -1,8 +1,13 @@
 {
- "updated": 1798165266334,
+ "updated": 1798167533533,
  "matched": 1592,
  "listed": 222,
  "fresh": [
+  {
+   "company": "Willis Re",
+   "title": "Intern - Catastrophe Analytics & Advisory",
+   "posted": 1798159537730
+  },
   {
    "company": "Parker Hannifin",
    "title": "Data Analytics IT Intern",
@@ -11,11 +16,6 @@
   {
    "company": "Avista",
    "title": "Fleet Operations Data Intern (Data Analytics/Science, Acturial Science, Business Majors)",
-   "posted": 1798137905995
-  },
-  {
-   "company": "Federal Home Loan Bank of Indianapolis (FHLBI)",
-   "title": "Analytics Engineer Intern",
    "posted": 1798137905995
   }
  ]
