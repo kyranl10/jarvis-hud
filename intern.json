@@ -1,8 +1,13 @@
 {
- "updated": 1798201259185,
+ "updated": 1798203526924,
  "matched": 1602,
  "listed": 230,
  "fresh": [
+  {
+   "company": "Uline",
+   "title": "Operations Analyst Internship - Summer 2027",
+   "posted": 1798199131408
+  },
   {
    "company": "HDR",
    "title": "Data Scientist Intern (Summer 2027)",
@@ -11,11 +16,6 @@
   {
    "company": "American Industrial Transport - AITX",
    "title": "Technology- Data & Analytics Internship",
-   "posted": 1798199131408
-  },
-  {
-   "company": "Meijer",
-   "title": "Data Science Intern - Summer 2027",
    "posted": 1798199131408
   }
  ]
