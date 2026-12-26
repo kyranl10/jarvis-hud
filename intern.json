@@ -1,8 +1,13 @@
 {
- "updated": 1798305643369,
+ "updated": 1798307926538,
  "matched": 1683,
  "listed": 281,
  "fresh": [
+  {
+   "company": "Navy Federal Credit Union",
+   "title": "Summer Associate Internship (Data Scientist)",
+   "posted": 1798303505444
+  },
   {
    "company": "Pinterest",
    "title": "Sales Analytics Intern 2027 (USA)",
@@ -11,11 +16,6 @@
   {
    "company": "SharkNinja",
    "title": "Summer 2027: Data Science Intern (May to August)",
-   "posted": 1798303505444
-  },
-  {
-   "company": "Tactile Medical",
-   "title": "Data Analytics & Enablement Intern",
    "posted": 1798303505444
   }
  ]
