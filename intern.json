@@ -1,8 +1,13 @@
 {
- "updated": 1798316435461,
- "matched": 1688,
- "listed": 286,
+ "updated": 1798318721164,
+ "matched": 1691,
+ "listed": 289,
  "fresh": [
+  {
+   "company": "Air Transport Services Group",
+   "title": "Talent Acquisition Systems and Analytics Intern",
+   "posted": 1798312891000
+  },
   {
    "company": "Navy Federal Credit Union",
    "title": "Summer Associate (Business Intelligence & Data Analytics)",
@@ -11,11 +16,6 @@
   {
    "company": "Pinterest",
    "title": "Sales Analytics Intern 2027 (USA)",
-   "posted": 1798303505444
-  },
-  {
-   "company": "SharkNinja",
-   "title": "Summer 2027: Data Science Intern (May to August)",
    "posted": 1798303505444
   }
  ]
