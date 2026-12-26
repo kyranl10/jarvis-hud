@@ -1,8 +1,13 @@
 {
- "updated": 1798287648681,
- "matched": 1660,
- "listed": 266,
+ "updated": 1798289923898,
+ "matched": 1662,
+ "listed": 268,
  "fresh": [
+  {
+   "company": "Southern Farm Bureau Life Insurance Company",
+   "title": "Business Intelligence/Data Insights Intern",
+   "posted": 1798285501612
+  },
   {
    "company": "Coinbase",
    "title": "Payment Risk Intern",
@@ -11,11 +16,6 @@
   {
    "company": "Q2",
    "title": "2027 Summer Internship - Machine Learning Engineer",
-   "posted": 1798285501612
-  },
-  {
-   "company": "Rivian and Volkswagen Group Technologies",
-   "title": "Data Engineering Intern - AI & Analytics (Summer 2027)",
    "posted": 1798285501612
   }
  ]
