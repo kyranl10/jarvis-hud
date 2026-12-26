@@ -1,8 +1,13 @@
 {
- "updated": 1798294835340,
+ "updated": 1798297118347,
  "matched": 1664,
- "listed": 270,
+ "listed": 266,
  "fresh": [
+  {
+   "company": "First Financial Bank",
+   "title": "Intern, Advanced Analytics & Product Delivery",
+   "posted": 1798292582110
+  },
   {
    "company": "Southern Farm Bureau Life Insurance Company",
    "title": "Business Intelligence/Data Insights Intern",
@@ -11,11 +16,6 @@
   {
    "company": "Coinbase",
    "title": "Payment Risk Intern",
-   "posted": 1798285501612
-  },
-  {
-   "company": "Q2",
-   "title": "2027 Summer Internship - Machine Learning Engineer",
    "posted": 1798285501612
   }
  ]
