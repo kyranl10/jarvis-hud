@@ -1,8 +1,13 @@
 {
- "updated": 1798392039096,
- "matched": 1703,
- "listed": 288,
+ "updated": 1798394324277,
+ "matched": 1705,
+ "listed": 290,
  "fresh": [
+  {
+   "company": "Navy Federal Credit Union",
+   "title": "Summer Associate Internship (Associate Business Intelligence Analyst)",
+   "posted": 1798393433981
+  },
   {
    "company": "Jewelers Mutual Group",
    "title": "Data Science Intern - Summer of 2027",
@@ -11,11 +16,6 @@
   {
    "company": "Tapestry",
    "title": "Summer IT, Digital & Data Analytics Internship",
-   "posted": 1798386361618
-  },
-  {
-   "company": "Walmart",
-   "title": "Summer 2027 Corporate Intern: Last Mile Delivery Data Science Intern",
    "posted": 1798386361618
   }
  ]
