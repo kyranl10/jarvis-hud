@@ -1,22 +1,22 @@
 {
- "updated": 1798420848772,
+ "updated": 1798423126028,
  "matched": 1708,
- "listed": 286,
+ "listed": 285,
  "fresh": [
+  {
+   "company": "Milwaukee Bucks",
+   "title": "Business Strategy & Analytics Intern",
+   "posted": 1798417170000
+  },
+  {
+   "company": "RouteOne",
+   "title": "Business Intelligence Intern",
+   "posted": 1798415499000
+  },
   {
    "company": "Beech-Nut Nutrition Company",
    "title": "Category and Business Analytics Intern - Sales",
    "posted": 1798413726000
-  },
-  {
-   "company": "Navy Federal Credit Union",
-   "title": "Summer Associate Internship (Associate Business Intelligence Analyst)",
-   "posted": 1798393433981
-  },
-  {
-   "company": "Jewelers Mutual Group",
-   "title": "Data Science Intern - Summer of 2027",
-   "posted": 1798386361618
   }
  ]
 }
