@@ -1,8 +1,13 @@
 {
- "updated": 1798417241501,
- "matched": 1706,
- "listed": 284,
+ "updated": 1798419531323,
+ "matched": 1708,
+ "listed": 286,
  "fresh": [
+  {
+   "company": "Beech-Nut Nutrition Company",
+   "title": "Category and Business Analytics Intern - Sales",
+   "posted": 1798413726000
+  },
   {
    "company": "Navy Federal Credit Union",
    "title": "Summer Associate Internship (Associate Business Intelligence Analyst)",
@@ -11,11 +16,6 @@
   {
    "company": "Jewelers Mutual Group",
    "title": "Data Science Intern - Summer of 2027",
-   "posted": 1798386361618
-  },
-  {
-   "company": "Tapestry",
-   "title": "Summer IT, Digital & Data Analytics Internship",
    "posted": 1798386361618
   }
  ]
