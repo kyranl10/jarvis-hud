@@ -1,8 +1,13 @@
 {
- "updated": 1798561258976,
- "matched": 1754,
- "listed": 301,
+ "updated": 1798563526465,
+ "matched": 1755,
+ "listed": 302,
  "fresh": [
+  {
+   "company": "The Port Authority of New York & New Jersey",
+   "title": "Summer Intern, Technology & Data Analytics",
+   "posted": 1798556434000
+  },
   {
    "company": "ArchWell Health",
    "title": "Intern, Medical Economics",
@@ -12,11 +17,6 @@
    "company": "Trivelo Marketing",
    "title": "Insurance Product Analyst Intern",
    "posted": 1798555462980
-  },
-  {
-   "company": "IMG Academy",
-   "title": "Research and Insights Intern, Summer 2027",
-   "posted": 1798512332848
   }
  ]
 }
