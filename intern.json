@@ -1,8 +1,13 @@
 {
- "updated": 1798554048808,
- "matched": 1748,
- "listed": 299,
+ "updated": 1798556321104,
+ "matched": 1753,
+ "listed": 304,
  "fresh": [
+  {
+   "company": "ArchWell Health",
+   "title": "Intern, Medical Economics",
+   "posted": 1798555462980
+  },
   {
    "company": "IMG Academy",
    "title": "Research and Insights Intern, Summer 2027",
@@ -11,11 +16,6 @@
   {
    "company": "Pratt & Whitney",
    "title": "Statistics & Data Analytics Intern - Summer 2027",
-   "posted": 1798512332848
-  },
-  {
-   "company": "The Port Authority of New York & New Jersey",
-   "title": "Summer Intern, E-ZPass Customer Service & Data Analytics",
    "posted": 1798512332848
   }
  ]
