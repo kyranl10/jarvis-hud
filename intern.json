@@ -1,8 +1,13 @@
 {
- "updated": 1798564854551,
+ "updated": 1798567121455,
  "matched": 1755,
  "listed": 302,
  "fresh": [
+  {
+   "company": "Jack Henry",
+   "title": "AI Platform Support Engineer Intern",
+   "posted": 1798559165000
+  },
   {
    "company": "The Port Authority of New York & New Jersey",
    "title": "Summer Intern, Technology & Data Analytics",
@@ -11,11 +16,6 @@
   {
    "company": "ArchWell Health",
    "title": "Intern, Medical Economics",
-   "posted": 1798555462980
-  },
-  {
-   "company": "Trivelo Marketing",
-   "title": "Insurance Product Analyst Intern",
    "posted": 1798555462980
   }
  ]
