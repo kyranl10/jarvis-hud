@@ -1,8 +1,13 @@
 {
- "updated": 1798636852653,
+ "updated": 1798639120273,
  "matched": 1773,
- "listed": 311,
+ "listed": 305,
  "fresh": [
+  {
+   "company": "Port Authority of NY & NJ",
+   "title": "Summer Intern, Roadside Tolling & Data Analytics",
+   "posted": 1798631603000
+  },
   {
    "company": "DC Water",
    "title": "Facilities Asset Data Analytics Intern",
@@ -11,11 +16,6 @@
   {
    "company": "Perpay Inc.",
    "title": "Analytics Internship, Summer 2027",
-   "posted": 1798577107129
-  },
-  {
-   "company": "MKS Inc.",
-   "title": "2027 Summer Intern - Data Analytics (R20826)",
    "posted": 1798577107129
   }
  ]
