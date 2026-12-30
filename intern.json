@@ -1,8 +1,13 @@
 {
- "updated": 1798654844142,
+ "updated": 1798657125260,
  "matched": 1780,
  "listed": 301,
  "fresh": [
+  {
+   "company": "Rio Tinto",
+   "title": "Intern-Data Engineer",
+   "posted": 1798649996000
+  },
   {
    "company": "Green Bay Packaging",
    "title": "Data Analytics Intern",
@@ -11,11 +16,6 @@
   {
    "company": "TransUnion",
    "title": "Data Analysis Internship - Summer 2027",
-   "posted": 1798645289844
-  },
-  {
-   "company": "Genmab",
-   "title": "US Market Data & Technology Intern",
    "posted": 1798645289844
   }
  ]
