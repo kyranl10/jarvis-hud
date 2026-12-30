@@ -1,8 +1,13 @@
 {
- "updated": 1798633256824,
+ "updated": 1798635530853,
  "matched": 1771,
  "listed": 309,
  "fresh": [
+  {
+   "company": "DC Water",
+   "title": "Facilities Asset Data Analytics Intern",
+   "posted": 1798626989000
+  },
   {
    "company": "Perpay Inc.",
    "title": "Analytics Internship, Summer 2027",
@@ -11,11 +16,6 @@
   {
    "company": "MKS Inc.",
    "title": "2027 Summer Intern - Data Analytics (R20826)",
-   "posted": 1798577107129
-  },
-  {
-   "company": "Kaiser Permanente",
-   "title": "Data Analytics-Bachelors-Intern",
    "posted": 1798577107129
   }
  ]
