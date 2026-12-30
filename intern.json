@@ -1,8 +1,13 @@
 {
- "updated": 1798658449160,
- "matched": 1780,
- "listed": 301,
+ "updated": 1798660720531,
+ "matched": 1785,
+ "listed": 304,
  "fresh": [
+  {
+   "company": "Procter & Gamble",
+   "title": "Analytics & Insights Internship (Advanced Analytics)",
+   "posted": 1798659863187
+  },
   {
    "company": "Rio Tinto",
    "title": "Intern-Data Engineer",
@@ -12,11 +17,6 @@
    "company": "Green Bay Packaging",
    "title": "Data Analytics Intern",
    "posted": 1798646887000
-  },
-  {
-   "company": "TransUnion",
-   "title": "Data Analysis Internship - Summer 2027",
-   "posted": 1798645289844
   }
  ]
 }
