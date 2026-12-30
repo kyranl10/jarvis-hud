@@ -1,8 +1,13 @@
 {
- "updated": 1798644056931,
- "matched": 1773,
- "listed": 305,
+ "updated": 1798646330911,
+ "matched": 1776,
+ "listed": 307,
  "fresh": [
+  {
+   "company": "TransUnion",
+   "title": "Data Analysis Internship - Summer 2027",
+   "posted": 1798645289844
+  },
   {
    "company": "Port Authority of NY & NJ",
    "title": "Summer Intern, Roadside Tolling & Data Analytics",
@@ -12,11 +17,6 @@
    "company": "DC Water",
    "title": "Facilities Asset Data Analytics Intern",
    "posted": 1798626989000
-  },
-  {
-   "company": "Perpay Inc.",
-   "title": "Analytics Internship, Summer 2027",
-   "posted": 1798577107129
   }
  ]
 }
