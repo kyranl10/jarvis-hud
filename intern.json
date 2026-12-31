@@ -1,22 +1,22 @@
 {
- "updated": 1798676446347,
- "matched": 1797,
+ "updated": 1798678726328,
+ "matched": 1800,
  "listed": 302,
  "fresh": [
   {
-   "company": "Constellation Brands",
-   "title": "Intern, Data Science",
-   "posted": 1798663633902
+   "company": "Brooks Running",
+   "title": "AI & Data Innovation Intern",
+   "posted": 1798672979000
   },
   {
-   "company": "SEPHORA",
-   "title": "Intern, eCommerce Engineering",
-   "posted": 1798663633902
+   "company": "CAPITAL Services",
+   "title": "Data Scientist Intern",
+   "posted": 1798672872000
   },
   {
-   "company": "Auto-Owners Insurance",
-   "title": "Predictive Modeler Intern - Summer 2027",
-   "posted": 1798663633902
+   "company": "Genmab",
+   "title": "Clinical Biomarker Data Analytics Intern",
+   "posted": 1798672447000
   }
  ]
 }
