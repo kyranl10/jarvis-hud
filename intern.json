@@ -1,8 +1,13 @@
 {
- "updated": 1798734058832,
+ "updated": 1798736318019,
  "matched": 1801,
- "listed": 289,
+ "listed": 269,
  "fresh": [
+  {
+   "company": "Shamrock Trading",
+   "title": "Analytics Engineer Intern",
+   "posted": 1798700400000
+  },
   {
    "company": "U.S. Venture",
    "title": "Data Analytics Engineer Intern",
@@ -12,11 +17,6 @@
    "company": "Brooks Running",
    "title": "AI & Data Innovation Intern",
    "posted": 1798672979000
-  },
-  {
-   "company": "CAPITAL Services",
-   "title": "Data Scientist Intern",
-   "posted": 1798672872000
   }
  ]
 }
