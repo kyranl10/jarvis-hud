@@ -1,5 +1,5 @@
 {
- "updated": 1798752063766,
+ "updated": 1798754333739,
  "matched": 1804,
  "listed": 254,
  "fresh": [
@@ -9,14 +9,14 @@
    "posted": 1798700400000
   },
   {
+   "company": "Empower",
+   "title": "Data Scientist Intern",
+   "posted": 1798675200000
+  },
+  {
    "company": "U.S. Venture",
    "title": "Data Analytics Engineer Intern",
    "posted": 1798673877000
-  },
-  {
-   "company": "Brooks Running",
-   "title": "AI & Data Innovation Intern",
-   "posted": 1798672979000
   }
  ]
 }
