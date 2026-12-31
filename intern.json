@@ -1,22 +1,22 @@
 {
- "updated": 1798755656993,
+ "updated": 1798757919763,
  "matched": 1807,
  "listed": 257,
  "fresh": [
   {
+   "company": "McDonald's",
+   "title": "Business Technical Analyst Intern",
+   "posted": 1798753853000
+  },
+  {
+   "company": "Biogen",
+   "title": "Intern, Real World Data Analytics",
+   "posted": 1798753853000
+  },
+  {
    "company": "Shamrock Trading",
    "title": "Analytics Engineer Intern",
    "posted": 1798700400000
-  },
-  {
-   "company": "Empower",
-   "title": "Data Scientist Intern",
-   "posted": 1798675200000
-  },
-  {
-   "company": "U.S. Venture",
-   "title": "Data Analytics Engineer Intern",
-   "posted": 1798673877000
   }
  ]
 }
