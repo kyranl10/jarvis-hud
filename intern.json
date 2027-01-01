@@ -1,22 +1,22 @@
 {
- "updated": 1798820452743,
+ "updated": 1798822729895,
  "matched": 1816,
- "listed": 238,
+ "listed": 230,
  "fresh": [
+  {
+   "company": "Honeywell",
+   "title": "Information Systems, IT, Cyber Engineer & Data Science - Summer 2027 Intern",
+   "posted": 1798815634000
+  },
+  {
+   "company": "AffirmedRx",
+   "title": "Intern, Reporting Analyst",
+   "posted": 1798815634000
+  },
   {
    "company": "ASTM International",
    "title": "Additive Manufacturing Materials Data Intern",
    "posted": 1798800861000
-  },
-  {
-   "company": "Dollar Tree",
-   "title": "Supply Chain Intern - Engineering & Analytics",
-   "posted": 1798761600000
-  },
-  {
-   "company": "McDonald's",
-   "title": "Business Technical Analyst Intern",
-   "posted": 1798753853000
   }
  ]
 }
