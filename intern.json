@@ -1,8 +1,13 @@
 {
- "updated": 1798888852771,
+ "updated": 1798891125197,
  "matched": 1822,
- "listed": 229,
+ "listed": 199,
  "fresh": [
+  {
+   "company": "Uline",
+   "title": "Sales Analyst Internship - Summer 2027",
+   "posted": 1798850632338
+  },
   {
    "company": "Textron",
    "title": "2027 Internship - Data Analyst - Sales",
@@ -12,11 +17,6 @@
    "company": "Federal Home Loan Bank of Indianapolis (FHLBI)",
    "title": "MPP Data Analytics Intern",
    "posted": 1798850607346
-  },
-  {
-   "company": "Honeywell",
-   "title": "Information Systems, IT, Cyber Engineer & Data Science - Summer 2027 Intern",
-   "posted": 1798815634000
   }
  ]
 }
