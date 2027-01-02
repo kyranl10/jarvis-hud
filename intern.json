@@ -1,8 +1,13 @@
 {
- "updated": 1798852852540,
+ "updated": 1798855121106,
  "matched": 1822,
  "listed": 229,
  "fresh": [
+  {
+   "company": "Textron",
+   "title": "2027 Internship - Data Analyst - Sales",
+   "posted": 1798850632338
+  },
   {
    "company": "Federal Home Loan Bank of Indianapolis (FHLBI)",
    "title": "MPP Data Analytics Intern",
@@ -11,11 +16,6 @@
   {
    "company": "Honeywell",
    "title": "Information Systems, IT, Cyber Engineer & Data Science - Summer 2027 Intern",
-   "posted": 1798815634000
-  },
-  {
-   "company": "AffirmedRx",
-   "title": "Intern, Reporting Analyst",
    "posted": 1798815634000
   }
  ]
